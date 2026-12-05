@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Provided Problem A inputs (grader supplies unseen files at runtime)
+problem_a/register_a.csv
+problem_a/register_b.csv
+problem_a/sample_key.csv
+problem_a/check_format.py

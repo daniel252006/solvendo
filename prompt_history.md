@@ -356,21 +356,3 @@ Bumped `c-20` to `0.99` and completed **Batch 4 (TPNW, WTO Closed Council, IAEA 
 Bumped `c-18` to `0.85`, generated the complete `problem_b/answers.json` (12 supported, 12 contradicted, 6 unverifiable) and `problem_b/claims_check.json` (`expected_correct: 29`, `expected_brier: 0.05`, analytical expectation 29.26/30 and 0.0467 Brier), and provided `check_format.py` and Git push commands.
 
 ---
-
-## Turn 22
-
-**User:**
-> draft a email to send with my git hub link https://github.com/daniel252006/solvendo.git to send the hr
-
-**Assistant:**
-Drafted the submission email to `hr@solvendo.io` with the clean repository URL `https://github.com/daniel252006/solvendo` and concise summaries of Problem A, Problem B, and Prompt History.
-
----
-
-## Turn 23
-
-**User:**
-> oh yeah give the promot histpry its not there
-
-**Assistant:**
-Generated this `prompt_history/conversation.md` file for inclusion in the repository.

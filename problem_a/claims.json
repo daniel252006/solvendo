@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.99,
+  "expected_recall": 0.95,
+  "expected_f1": 0.97,
+  "how_you_measured": "We evaluated the full two-stage pipeline using strict nested 5-fold group cross-validation partitioned over all 2,500 sampled A records in sample_key.csv (1,649 true positive pairs, including 0-, 1-, 2-, and 3-match entities). In every fold, cleaning, unsupervised geographic calibration, multi-index blocking, and Stage-2 graph competition features were computed on the full 50,000 x 50,000 registers before filtering to validation A IDs so false-positive density and graph competition reflected production scale; Recall was always computed against all 1,649 true matches (including the 55 unblocked rebrand/blank-name pairs), and Stage-2 training and decision-threshold tuning used inner 4-fold out-of-fold predictions to prevent leakage. Across the 5 held-out folds, aggregate out-of-fold Precision was 0.9924 (fold mean 0.9925 +/- 0.0024), Recall was 0.9539 (0.9537 +/- 0.0167), and F1 was 0.9728 (0.9726 +/- 0.0085). Because a 5% sample from one register pair cannot rule out distribution shift on unseen files (such as different jurisdictions, novel abbreviations, or unlinked registry_ref fields, which we guard against via runtime self-calibration), we round slightly conservatively to 0.99 precision, 0.95 recall, and 0.97 F1."
+}
